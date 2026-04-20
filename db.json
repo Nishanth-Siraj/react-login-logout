@@ -1,0 +1,37 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Arjun Sharma",
+      "email": "arjun@demo.com",
+      "password": "password123",
+      "role": "Admin",
+      "avatar": "AS",
+      "department": "Engineering",
+      "joinDate": "2023-01-15"
+    },
+    {
+      "id": 2,
+      "name": "Priya Nair",
+      "email": "priya@demo.com",
+      "password": "pass456",
+      "role": "Developer",
+      "avatar": "PN",
+      "department": "Product",
+      "joinDate": "2023-06-01"
+    }
+  ],
+  "stats": [
+    { "id": 1, "label": "Total Projects", "value": 24, "trend": "+12%", "up": true },
+    { "id": 2, "label": "Active Tasks", "value": 138, "trend": "+5%", "up": true },
+    { "id": 3, "label": "Team Members", "value": 16, "trend": "-2%", "up": false },
+    { "id": 4, "label": "Completed", "value": 87, "trend": "+18%", "up": true }
+  ],
+  "activity": [
+    { "id": 1, "text": "New project Orion deployed to staging", "time": "2 min ago", "type": "deploy" },
+    { "id": 2, "text": "Priya merged pull request #204", "time": "18 min ago", "type": "merge" },
+    { "id": 3, "text": "Sprint 14 planning session completed", "time": "1 hr ago", "type": "meeting" },
+    { "id": 4, "text": "Database backup finished successfully", "time": "3 hr ago", "type": "backup" },
+    { "id": 5, "text": "API rate limit alert resolved", "time": "5 hr ago", "type": "alert" }
+  ]
+}
